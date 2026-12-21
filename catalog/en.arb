@@ -60932,6 +60932,47 @@
       "web"
     ]
   },
+  "web.admin.access.groups.card.evictionOn": "Priority eviction",
+  "@web.admin.access.groups.card.evictionOn": {
+    "description": "Access policy and stream pool administration: access groups card evictionOn. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.card.groupStreams": "{count, plural, one {{count_text} group stream} other {{count_text} group streams}}",
+  "@web.admin.access.groups.card.groupStreams": {
+    "description": "Access policy and stream pool administration: access groups card groupStreams. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "description": "Count used to choose plural wording."
+      },
+      "count_text": {
+        "type": "String",
+        "description": "Displayed count_text value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.card.groupTranscodes": "{count, plural, one {{count_text} group transcode} other {{count_text} group transcodes}}",
+  "@web.admin.access.groups.card.groupTranscodes": {
+    "description": "Access policy and stream pool administration: access groups card groupTranscodes. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "description": "Count used to choose plural wording."
+      },
+      "count_text": {
+        "type": "String",
+        "description": "Displayed count_text value in this access policy or stream simulator message."
+      }
+    }
+  },
   "web.admin.access.groups.card.libraryCount": "{count, plural, one {{count_text} library} other {{count_text} libraries}}",
   "@web.admin.access.groups.card.libraryCount": {
     "description": "Web: admin Access Groups page: fact on a group card with how many libraries the group can use. {count}: the number of libraries. {count_text}: the same number as shown, without digit grouping.",
@@ -60962,6 +61003,19 @@
       "web"
     ]
   },
+  "web.admin.access.groups.card.priority": "Priority {priority}",
+  "@web.admin.access.groups.card.priority": {
+    "description": "Access policy and stream pool administration: access groups card priority. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "priority": {
+        "type": "String",
+        "description": "Displayed priority value in this access policy or stream simulator message."
+      }
+    }
+  },
   "web.admin.access.groups.card.requestsOff": "No requests",
   "@web.admin.access.groups.card.requestsOff": {
     "description": "Web: admin Access Groups page: fact on a group card when members may not request media.",
@@ -60990,6 +61044,36 @@
     "x-platforms": [
       "web"
     ]
+  },
+  "web.admin.access.groups.card.streamsPerAccount": "{count, plural, one {{count_text} stream / account} other {{count_text} streams / account}}",
+  "@web.admin.access.groups.card.streamsPerAccount": {
+    "description": "Access policy and stream pool administration: access groups card streamsPerAccount. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "description": "Count used to choose plural wording."
+      },
+      "count_text": {
+        "type": "String",
+        "description": "Displayed count_text value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.card.subGroupOf": "Sub-group of {parent}",
+  "@web.admin.access.groups.card.subGroupOf": {
+    "description": "Access policy and stream pool administration: access groups card subGroupOf. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "parent": {
+        "type": "String",
+        "description": "Displayed parent value in this access policy or stream simulator message."
+      }
+    }
   },
   "web.admin.access.groups.changes.allPermissions": "All",
   "@web.admin.access.groups.changes.allPermissions": {
@@ -61036,6 +61120,20 @@
   "web.admin.access.groups.changes.downloads": "Downloads",
   "@web.admin.access.groups.changes.downloads": {
     "description": "Web: admin Access Groups page, group editor: move confirmation dialog: list of settings that change. Setting name: whether downloads are allowed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.changes.groupStreams": "Group stream pool",
+  "@web.admin.access.groups.changes.groupStreams": {
+    "description": "Access policy and stream pool administration: access groups changes groupStreams. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.changes.groupTranscodes": "Group transcode pool",
+  "@web.admin.access.groups.changes.groupTranscodes": {
+    "description": "Access policy and stream pool administration: access groups changes groupTranscodes. Preserves the English shipped by the access-group stream pool feature.",
     "x-platforms": [
       "web"
     ]
@@ -61132,6 +61230,13 @@
   "web.admin.access.groups.changes.requests": "Requests",
   "@web.admin.access.groups.changes.requests": {
     "description": "Web: admin Access Groups page, group editor: move confirmation dialog: list of settings that change. Setting name: whether accounts can make media requests.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.changes.streamPriority": "Default stream priority",
+  "@web.admin.access.groups.changes.streamPriority": {
+    "description": "Access policy and stream pool administration: access groups changes streamPriority. Preserves the English shipped by the access-group stream pool feature.",
     "x-platforms": [
       "web"
     ]
@@ -61730,6 +61835,69 @@
       "web"
     ]
   },
+  "web.admin.access.groups.parent.cannotBeDefault": "Sub-groups cannot be set as the server default group.",
+  "@web.admin.access.groups.parent.cannotBeDefault": {
+    "description": "Access policy and stream pool administration: access groups parent cannotBeDefault. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.parent.ceilingSummary": "Parent ceiling ({parent}): group streams {streams}, group transcodes {transcodes}.",
+  "@web.admin.access.groups.parent.ceilingSummary": {
+    "description": "Access policy and stream pool administration: access groups parent ceilingSummary. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "parent": {
+        "type": "String",
+        "description": "Displayed parent value in this access policy or stream simulator message."
+      },
+      "streams": {
+        "type": "String",
+        "description": "Displayed streams value in this access policy or stream simulator message."
+      },
+      "transcodes": {
+        "type": "String",
+        "description": "Displayed transcodes value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.parent.help": "Nest under a top-level group (1 level max) to share its pool ceiling and tighten settings for a sub-tier.",
+  "@web.admin.access.groups.parent.help": {
+    "description": "Access policy and stream pool administration: access groups parent help. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.parent.label": "Parent access group",
+  "@web.admin.access.groups.parent.label": {
+    "description": "Access policy and stream pool administration: access groups parent label. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.parent.lockedDefault": "The server default group must stay top-level.",
+  "@web.admin.access.groups.parent.lockedDefault": {
+    "description": "Access policy and stream pool administration: access groups parent lockedDefault. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.parent.lockedHasChildren": "Groups that have sub-groups cannot be nested under another parent.",
+  "@web.admin.access.groups.parent.lockedHasChildren": {
+    "description": "Access policy and stream pool administration: access groups parent lockedHasChildren. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.parent.none": "None (top-level group)",
+  "@web.admin.access.groups.parent.none": {
+    "description": "Access policy and stream pool administration: access groups parent none. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.access.groups.permissions.allowAll": "Allow all",
   "@web.admin.access.groups.permissions.allowAll": {
     "description": "Web: admin Access Groups page, group editor: visible label beside the switch that allows every assignable permission.",
@@ -61969,9 +62137,93 @@
       "web"
     ]
   },
+  "web.admin.access.groups.streams.evictPausedFirst": "Evict paused streams first",
+  "@web.admin.access.groups.streams.evictPausedFirst": {
+    "description": "Access policy and stream pool administration: access groups streams evictPausedFirst. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.evictPausedFirstDescription": "Among lowest-priority active streams, stop paused ones before actively playing ones.",
+  "@web.admin.access.groups.streams.evictPausedFirstDescription": {
+    "description": "Access policy and stream pool administration: access groups streams evictPausedFirstDescription. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.evictionLongestRemaining": "Evict lowest priority (longest time remaining)",
+  "@web.admin.access.groups.streams.evictionLongestRemaining": {
+    "description": "Access policy and stream pool administration: access groups streams evictionLongestRemaining. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.evictionNewestStarted": "Evict lowest priority (most recently started)",
+  "@web.admin.access.groups.streams.evictionNewestStarted": {
+    "description": "Access policy and stream pool administration: access groups streams evictionNewestStarted. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.evictionNone": "Block new stream (eviction off)",
+  "@web.admin.access.groups.streams.evictionNone": {
+    "description": "Access policy and stream pool administration: access groups streams evictionNone. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.evictionOldestStarted": "Evict lowest priority (oldest running)",
+  "@web.admin.access.groups.streams.evictionOldestStarted": {
+    "description": "Access policy and stream pool administration: access groups streams evictionOldestStarted. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.evictionPolicy": "When group pool is full",
+  "@web.admin.access.groups.streams.evictionPolicy": {
+    "description": "Access policy and stream pool administration: access groups streams evictionPolicy. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.evictionShortestRemaining": "Evict lowest priority (shortest time remaining)",
+  "@web.admin.access.groups.streams.evictionShortestRemaining": {
+    "description": "Access policy and stream pool administration: access groups streams evictionShortestRemaining. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.groupMax": "Group max streams",
+  "@web.admin.access.groups.streams.groupMax": {
+    "description": "Access policy and stream pool administration: access groups streams groupMax. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.groupMaxTranscodes": "Group max transcodes",
+  "@web.admin.access.groups.streams.groupMaxTranscodes": {
+    "description": "Access policy and stream pool administration: access groups streams groupMaxTranscodes. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.groupPoolHelp": "Shared concurrent cap across all members in this group combined. Both per-account and group limits apply.",
+  "@web.admin.access.groups.streams.groupPoolHelp": {
+    "description": "Access policy and stream pool administration: access groups streams groupPoolHelp. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
   "web.admin.access.groups.streams.heading": "Concurrent streams",
   "@web.admin.access.groups.streams.heading": {
     "description": "Web: admin Access Groups page, group editor: heading of the concurrent streams and transcoding section.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.matchGroupLimit": "Match group limit",
+  "@web.admin.access.groups.streams.matchGroupLimit": {
+    "description": "Access policy and stream pool administration: access groups streams matchGroupLimit. Preserves the English shipped by the access-group stream pool feature.",
     "x-platforms": [
       "web"
     ]
@@ -61983,9 +62235,519 @@
       "web"
     ]
   },
+  "web.admin.access.groups.streams.maxExceedsGroup": "Max streams ({max}) cannot exceed Group max streams ({group}).",
+  "@web.admin.access.groups.streams.maxExceedsGroup": {
+    "description": "Access policy and stream pool administration: access groups streams maxExceedsGroup. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "max": {
+        "type": "String",
+        "description": "Displayed max value in this access policy or stream simulator message."
+      },
+      "group": {
+        "type": "String",
+        "description": "Displayed group value in this access policy or stream simulator message."
+      }
+    }
+  },
   "web.admin.access.groups.streams.maxTranscodes": "Max transcodes",
   "@web.admin.access.groups.streams.maxTranscodes": {
     "description": "Web: admin Access Groups page, group editor: label of the concurrent transcode limit field.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.maxTranscodesExceedsGroup": "Max transcodes ({max}) cannot exceed Group max transcodes ({group}).",
+  "@web.admin.access.groups.streams.maxTranscodesExceedsGroup": {
+    "description": "Access policy and stream pool administration: access groups streams maxTranscodesExceedsGroup. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "max": {
+        "type": "String",
+        "description": "Displayed max value in this access policy or stream simulator message."
+      },
+      "group": {
+        "type": "String",
+        "description": "Displayed group value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.streams.perAccountHelp": "Default limit for each member account individually, unless overridden on that account.",
+  "@web.admin.access.groups.streams.perAccountHelp": {
+    "description": "Access policy and stream pool administration: access groups streams perAccountHelp. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.priority": "Default stream priority",
+  "@web.admin.access.groups.streams.priority": {
+    "description": "Access policy and stream pool administration: access groups streams priority. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.priorityHelp": "Higher priority members can preempt lower-priority streams when priority eviction is enabled. Individual accounts can override this value.",
+  "@web.admin.access.groups.streams.priorityHelp": {
+    "description": "Access policy and stream pool administration: access groups streams priorityHelp. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.priorityHint": "Higher wins (e.g. 100, 110)",
+  "@web.admin.access.groups.streams.priorityHint": {
+    "description": "Access policy and stream pool administration: access groups streams priorityHint. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.simulate": "Simulate limits",
+  "@web.admin.access.groups.streams.simulate": {
+    "description": "Access policy and stream pool administration: access groups streams simulate. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.simulator.accountCap": "Per-account cap: {streams} streams · {transcodes} transcodes",
+  "@web.admin.access.groups.streams.simulator.accountCap": {
+    "description": "Access policy and stream pool administration: access groups streams simulator accountCap. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "streams": {
+        "type": "String",
+        "description": "Displayed streams value in this access policy or stream simulator message."
+      },
+      "transcodes": {
+        "type": "String",
+        "description": "Displayed transcodes value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.streams.simulator.activeSummary": "Active: {active} ({transcodes} transcode)",
+  "@web.admin.access.groups.streams.simulator.activeSummary": {
+    "description": "Access policy and stream pool administration: access groups streams simulator activeSummary. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "active": {
+        "type": "String",
+        "description": "Displayed active value in this access policy or stream simulator message."
+      },
+      "transcodes": {
+        "type": "String",
+        "description": "Displayed transcodes value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.streams.simulator.addDirect": "+ Direct",
+  "@web.admin.access.groups.streams.simulator.addDirect": {
+    "description": "Access policy and stream pool administration: access groups streams simulator addDirect. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.simulator.addTranscode": "+ Transcode",
+  "@web.admin.access.groups.streams.simulator.addTranscode": {
+    "description": "Access policy and stream pool administration: access groups streams simulator addTranscode. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.simulator.allowedDirect": "Allowed: {member} started a direct play stream.",
+  "@web.admin.access.groups.streams.simulator.allowedDirect": {
+    "description": "Access policy and stream pool administration: access groups streams simulator allowedDirect. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "member": {
+        "type": "String",
+        "description": "Displayed member value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.streams.simulator.allowedTranscode": "Allowed: {member} started a transcode stream.",
+  "@web.admin.access.groups.streams.simulator.allowedTranscode": {
+    "description": "Access policy and stream pool administration: access groups streams simulator allowedTranscode. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "member": {
+        "type": "String",
+        "description": "Displayed member value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.streams.simulator.deniedGroupStreams": "Denied (group_max_streams_exceeded): the group pool is full ({used}/{cap}), even if {member} has per-account room left.",
+  "@web.admin.access.groups.streams.simulator.deniedGroupStreams": {
+    "description": "Access policy and stream pool administration: access groups streams simulator deniedGroupStreams. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "used": {
+        "type": "String",
+        "description": "Displayed used value in this access policy or stream simulator message."
+      },
+      "cap": {
+        "type": "String",
+        "description": "Displayed cap value in this access policy or stream simulator message."
+      },
+      "member": {
+        "type": "String",
+        "description": "Displayed member value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.streams.simulator.deniedGroupTranscodes": "Denied for {member}: access group transcode pool full ({used}/{cap}) — group_max_transcodes_exceeded.",
+  "@web.admin.access.groups.streams.simulator.deniedGroupTranscodes": {
+    "description": "Access policy and stream pool administration: access groups streams simulator deniedGroupTranscodes. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "member": {
+        "type": "String",
+        "description": "Displayed member value in this access policy or stream simulator message."
+      },
+      "used": {
+        "type": "String",
+        "description": "Displayed used value in this access policy or stream simulator message."
+      },
+      "cap": {
+        "type": "String",
+        "description": "Displayed cap value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.streams.simulator.deniedNoLowerPriority": "Denied (group_max_streams_exceeded): pool is full and no active stream has strictly lower priority than {member} ({priority}).",
+  "@web.admin.access.groups.streams.simulator.deniedNoLowerPriority": {
+    "description": "Access policy and stream pool administration: access groups streams simulator deniedNoLowerPriority. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "member": {
+        "type": "String",
+        "description": "Displayed member value in this access policy or stream simulator message."
+      },
+      "priority": {
+        "type": "String",
+        "description": "Displayed priority value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.streams.simulator.deniedNoLowerPriorityTranscode": "Denied (group_max_transcodes_exceeded): transcode pool is full and no active transcode has strictly lower priority than {member} ({priority}).",
+  "@web.admin.access.groups.streams.simulator.deniedNoLowerPriorityTranscode": {
+    "description": "Access policy and stream pool administration: access groups streams simulator deniedNoLowerPriorityTranscode. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "member": {
+        "type": "String",
+        "description": "Displayed member value in this access policy or stream simulator message."
+      },
+      "priority": {
+        "type": "String",
+        "description": "Displayed priority value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.streams.simulator.deniedTranscodeDisabled": "Denied (transcoding_disabled): video transcoding is off for this group, so {member} cannot start a transcode.",
+  "@web.admin.access.groups.streams.simulator.deniedTranscodeDisabled": {
+    "description": "Access policy and stream pool administration: access groups streams simulator deniedTranscodeDisabled. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "member": {
+        "type": "String",
+        "description": "Displayed member value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.streams.simulator.deniedUserStreams": "Denied (max_streams_exceeded): {member} already reached their per-account limit ({used}/{cap}).",
+  "@web.admin.access.groups.streams.simulator.deniedUserStreams": {
+    "description": "Access policy and stream pool administration: access groups streams simulator deniedUserStreams. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "member": {
+        "type": "String",
+        "description": "Displayed member value in this access policy or stream simulator message."
+      },
+      "used": {
+        "type": "String",
+        "description": "Displayed used value in this access policy or stream simulator message."
+      },
+      "cap": {
+        "type": "String",
+        "description": "Displayed cap value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.streams.simulator.deniedUserTranscodes": "Denied (max_transcodes_exceeded): {member} already reached their per-account transcode limit ({used}/{cap}).",
+  "@web.admin.access.groups.streams.simulator.deniedUserTranscodes": {
+    "description": "Access policy and stream pool administration: access groups streams simulator deniedUserTranscodes. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "member": {
+        "type": "String",
+        "description": "Displayed member value in this access policy or stream simulator message."
+      },
+      "used": {
+        "type": "String",
+        "description": "Displayed used value in this access policy or stream simulator message."
+      },
+      "cap": {
+        "type": "String",
+        "description": "Displayed cap value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.streams.simulator.description": "Test how this group's per-account limits and shared group pool work together when multiple members start streams at the same time.",
+  "@web.admin.access.groups.streams.simulator.description": {
+    "description": "Access policy and stream pool administration: access groups streams simulator description. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.simulator.evictedDirect": "Preempted {victim}'s {stream} (priority {victim_priority}) so {member} (priority {member_priority}) could start a direct stream.",
+  "@web.admin.access.groups.streams.simulator.evictedDirect": {
+    "description": "Access policy and stream pool administration: access groups streams simulator evictedDirect. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "victim": {
+        "type": "String",
+        "description": "Displayed victim value in this access policy or stream simulator message."
+      },
+      "stream": {
+        "type": "String",
+        "description": "Displayed stream value in this access policy or stream simulator message."
+      },
+      "victim_priority": {
+        "type": "String",
+        "description": "Displayed victimPriority value in this access policy or stream simulator message."
+      },
+      "member": {
+        "type": "String",
+        "description": "Displayed member value in this access policy or stream simulator message."
+      },
+      "member_priority": {
+        "type": "String",
+        "description": "Displayed memberPriority value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.streams.simulator.evictedTranscode": "Preempted {victim}'s {stream} (priority {victim_priority}) so {member} (priority {member_priority}) could start a transcode.",
+  "@web.admin.access.groups.streams.simulator.evictedTranscode": {
+    "description": "Access policy and stream pool administration: access groups streams simulator evictedTranscode. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "victim": {
+        "type": "String",
+        "description": "Displayed victim value in this access policy or stream simulator message."
+      },
+      "stream": {
+        "type": "String",
+        "description": "Displayed stream value in this access policy or stream simulator message."
+      },
+      "victim_priority": {
+        "type": "String",
+        "description": "Displayed victimPriority value in this access policy or stream simulator message."
+      },
+      "member": {
+        "type": "String",
+        "description": "Displayed member value in this access policy or stream simulator message."
+      },
+      "member_priority": {
+        "type": "String",
+        "description": "Displayed memberPriority value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.streams.simulator.evictionMode": "Priority eviction: {mode}",
+  "@web.admin.access.groups.streams.simulator.evictionMode": {
+    "description": "Access policy and stream pool administration: access groups streams simulator evictionMode. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "mode": {
+        "type": "String",
+        "description": "Displayed mode value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.streams.simulator.groupStreamsMeter": "Group active streams",
+  "@web.admin.access.groups.streams.simulator.groupStreamsMeter": {
+    "description": "Access policy and stream pool administration: access groups streams simulator groupStreamsMeter. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.simulator.groupTranscodesMeter": "Group active video transcodes",
+  "@web.admin.access.groups.streams.simulator.groupTranscodesMeter": {
+    "description": "Access policy and stream pool administration: access groups streams simulator groupTranscodesMeter. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.simulator.idlePrompt": "Start a direct play or transcode for any sample member to see whether Silo admits or denies it.",
+  "@web.admin.access.groups.streams.simulator.idlePrompt": {
+    "description": "Access policy and stream pool administration: access groups streams simulator idlePrompt. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.simulator.parentPoolBanner": "Parent pool ({parent}): {used} / {cap} streams · {transcodes_used} / {transcodes_cap} transcodes",
+  "@web.admin.access.groups.streams.simulator.parentPoolBanner": {
+    "description": "Access policy and stream pool administration: access groups streams simulator parentPoolBanner. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "parent": {
+        "type": "String",
+        "description": "Displayed parent value in this access policy or stream simulator message."
+      },
+      "used": {
+        "type": "String",
+        "description": "Displayed used value in this access policy or stream simulator message."
+      },
+      "cap": {
+        "type": "String",
+        "description": "Displayed cap value in this access policy or stream simulator message."
+      },
+      "transcodes_used": {
+        "type": "String",
+        "description": "Displayed transcodesUsed value in this access policy or stream simulator message."
+      },
+      "transcodes_cap": {
+        "type": "String",
+        "description": "Displayed transcodesCap value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.streams.simulator.pausedBadge": "Paused",
+  "@web.admin.access.groups.streams.simulator.pausedBadge": {
+    "description": "Access policy and stream pool administration: access groups streams simulator pausedBadge. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.simulator.priorityAria": "Stream priority for {member}",
+  "@web.admin.access.groups.streams.simulator.priorityAria": {
+    "description": "Access policy and stream pool administration: access groups streams simulator priorityAria. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "member": {
+        "type": "String",
+        "description": "Displayed member value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.streams.simulator.priorityLabel": "Priority",
+  "@web.admin.access.groups.streams.simulator.priorityLabel": {
+    "description": "Access policy and stream pool administration: access groups streams simulator priorityLabel. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.simulator.reset": "Stop all",
+  "@web.admin.access.groups.streams.simulator.reset": {
+    "description": "Access policy and stream pool administration: access groups streams simulator reset. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.simulator.stop": "Stop",
+  "@web.admin.access.groups.streams.simulator.stop": {
+    "description": "Access policy and stream pool administration: access groups streams simulator stop. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.simulator.stopped": "Stopped 1 stream for {member}.",
+  "@web.admin.access.groups.streams.simulator.stopped": {
+    "description": "Access policy and stream pool administration: access groups streams simulator stopped. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "member": {
+        "type": "String",
+        "description": "Displayed member value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.streams.simulator.streamChipDirect": "Direct · {minutes}m left",
+  "@web.admin.access.groups.streams.simulator.streamChipDirect": {
+    "description": "Access policy and stream pool administration: access groups streams simulator streamChipDirect. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "minutes": {
+        "type": "String",
+        "description": "Displayed minutes value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.streams.simulator.streamChipTranscode": "Transcode · {minutes}m left",
+  "@web.admin.access.groups.streams.simulator.streamChipTranscode": {
+    "description": "Access policy and stream pool administration: access groups streams simulator streamChipTranscode. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "minutes": {
+        "type": "String",
+        "description": "Displayed minutes value in this access policy or stream simulator message."
+      }
+    }
+  },
+  "web.admin.access.groups.streams.simulator.title": "Simulate stream limits",
+  "@web.admin.access.groups.streams.simulator.title": {
+    "description": "Access policy and stream pool administration: access groups streams simulator title. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.simulator.togglePause": "Pause",
+  "@web.admin.access.groups.streams.simulator.togglePause": {
+    "description": "Access policy and stream pool administration: access groups streams simulator togglePause. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.simulator.toggleResume": "Resume",
+  "@web.admin.access.groups.streams.simulator.toggleResume": {
+    "description": "Access policy and stream pool administration: access groups streams simulator toggleResume. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.access.groups.streams.simulator.unlimited": "Unlimited",
+  "@web.admin.access.groups.streams.simulator.unlimited": {
+    "description": "Access policy and stream pool administration: access groups streams simulator unlimited. Preserves the English shipped by the access-group stream pool feature.",
     "x-platforms": [
       "web"
     ]
@@ -71432,7 +72194,7 @@
       "web"
     ]
   },
-  "web.admin.backups.restore.policy.default": "This server's default access allows more {field, select, library_ids {libraries} max_playback_quality {playback quality} max_streams {streams at once} max_transcodes {transcodes at once} max_remote_stream_bitrate_kbps {remote streaming bitrate} max_local_stream_bitrate_kbps {local streaming bitrate} max_profiles {profiles} download_allowed {downloads} download_transcode_allowed {converted downloads} transcode_allowed {transcoding} audio_transcode_allowed {audio transcoding} requests_allowed {requests} other {permissions}} than the backup did ({here} here, {backup} in the backup).",
+  "web.admin.backups.restore.policy.default": "This server's default access allows more {field, select, library_ids {libraries} max_playback_quality {playback quality} max_streams {streams at once} max_transcodes {transcodes at once} group_max_streams {shared group streams at once} group_max_transcodes {shared group transcodes at once} parent_group_max_streams {parent group streams at once} parent_group_max_transcodes {parent group transcodes at once} stream_priority {stream priority} max_remote_stream_bitrate_kbps {remote streaming bitrate} max_local_stream_bitrate_kbps {local streaming bitrate} max_profiles {profiles} download_allowed {downloads} download_transcode_allowed {converted downloads} transcode_allowed {transcoding} audio_transcode_allowed {audio transcoding} requests_allowed {requests} other {permissions}} than the backup did ({here} here, {backup} in the backup).",
   "@web.admin.backups.restore.policy.default": {
     "description": "Web admin, Restore page: why a new account can't be created: the default access here allows more than the backup did. {field}: the access limit that differs, as an API value (selects the wording; other means permissions). {here}: this server's value, as display text from the server. {backup}: the backup's value, as display text from the server.",
     "placeholders": {
@@ -71450,7 +72212,7 @@
       "web"
     ]
   },
-  "web.admin.backups.restore.policy.group": "This server's {group} group allows more {field, select, library_ids {libraries} max_playback_quality {playback quality} max_streams {streams at once} max_transcodes {transcodes at once} max_remote_stream_bitrate_kbps {remote streaming bitrate} max_local_stream_bitrate_kbps {local streaming bitrate} max_profiles {profiles} download_allowed {downloads} download_transcode_allowed {converted downloads} transcode_allowed {transcoding} audio_transcode_allowed {audio transcoding} requests_allowed {requests} other {permissions}} than the backup did ({here} here, {backup} in the backup).",
+  "web.admin.backups.restore.policy.group": "This server's {group} group allows more {field, select, library_ids {libraries} max_playback_quality {playback quality} max_streams {streams at once} max_transcodes {transcodes at once} group_max_streams {shared group streams at once} group_max_transcodes {shared group transcodes at once} parent_group_max_streams {parent group streams at once} parent_group_max_transcodes {parent group transcodes at once} stream_priority {stream priority} max_remote_stream_bitrate_kbps {remote streaming bitrate} max_local_stream_bitrate_kbps {local streaming bitrate} max_profiles {profiles} download_allowed {downloads} download_transcode_allowed {converted downloads} transcode_allowed {transcoding} audio_transcode_allowed {audio transcoding} requests_allowed {requests} other {permissions}} than the backup did ({here} here, {backup} in the backup).",
   "@web.admin.backups.restore.policy.group": {
     "description": "Web admin, Restore page: why a new account can't be created: its access group here allows more than the backup did. {group}: the access group's name. {field}: the access limit that differs, as an API value (selects the wording; other means permissions). {here}: this server's value, as display text from the server. {backup}: the backup's value, as display text from the server.",
     "placeholders": {
@@ -108169,6 +108931,173 @@
       "web"
     ]
   },
+  "web.admin.plugins.permissions.approve": "Approve permissions",
+  "@web.admin.plugins.permissions.approve": {
+    "description": "Plugin installation permissions panel: approve.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.approveUpdate": "Approve update permissions",
+  "@web.admin.plugins.permissions.approveUpdate": {
+    "description": "Plugin installation permissions panel: approveUpdate.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.approved": "Approved",
+  "@web.admin.plugins.permissions.approved": {
+    "description": "Plugin installation permissions panel: approved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.changed": "This plugin’s permissions or update changed while you were reviewing them. Reload and review before approving again.",
+  "@web.admin.plugins.permissions.changed": {
+    "description": "Plugin installation permissions panel: changed.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.description": "Approve the server access this plugin needs. Silo manages its credentials automatically. Access remains tied to the approving administrator’s account.",
+  "@web.admin.plugins.permissions.description": {
+    "description": "Plugin installation permissions panel: description.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.enableAfterApproval": "Approve required permissions before enabling this plugin. Approval does not turn the plugin on.",
+  "@web.admin.plugins.permissions.enableAfterApproval": {
+    "description": "Plugin installation permissions panel: explains that approving required permissions and enabling the plugin are separate actions.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.loadError": "Silo could not load this plugin’s permissions.",
+  "@web.admin.plugins.permissions.loadError": {
+    "description": "Plugin installation permissions panel: loadError.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.needsApproval": "Needs approval",
+  "@web.admin.plugins.permissions.needsApproval": {
+    "description": "Plugin installation permissions panel: needsApproval.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.notApproved": "Not approved",
+  "@web.admin.plugins.permissions.notApproved": {
+    "description": "Plugin installation permissions panel: notApproved.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.optional": "Optional",
+  "@web.admin.plugins.permissions.optional": {
+    "description": "Plugin installation permissions panel: optional.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.reload": "Reload and review",
+  "@web.admin.plugins.permissions.reload": {
+    "description": "Plugin installation permissions panel: reload.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.reloadRequired": "Reload the plugin’s permissions before saving. A strong ETag is required.",
+  "@web.admin.plugins.permissions.reloadRequired": {
+    "description": "Plugin installation permissions panel: reloadRequired.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.required": "Required",
+  "@web.admin.plugins.permissions.required": {
+    "description": "Plugin installation permissions panel: required.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.revoke": "Revoke access",
+  "@web.admin.plugins.permissions.revoke": {
+    "description": "Plugin installation permissions panel: revoke.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.revokeDescription": "The plugin will lose its approved server permissions. Any approval for a pending update will also be removed. Features that need this access will stop working.",
+  "@web.admin.plugins.permissions.revokeDescription": {
+    "description": "Plugin installation permissions panel: revokeDescription.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.revokeTitle": "Revoke this plugin’s access?",
+  "@web.admin.plugins.permissions.revokeTitle": {
+    "description": "Plugin installation permissions panel: revokeTitle.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.saveError": "Silo could not save this plugin’s permissions.",
+  "@web.admin.plugins.permissions.saveError": {
+    "description": "Plugin installation permissions panel: saveError.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.title": "Permissions",
+  "@web.admin.plugins.permissions.title": {
+    "description": "Plugin installation permissions panel: title.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.unavailable": "The approved access is unavailable. Check that the plugin is enabled and the approving account is still an enabled administrator, then approve again if needed.",
+  "@web.admin.plugins.permissions.unavailable": {
+    "description": "Plugin installation permissions panel: unavailable.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.unsupported": "Not supported by this server",
+  "@web.admin.plugins.permissions.unsupported": {
+    "description": "Plugin installation permissions panel: unsupported.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.unsupportedRequired": "This version requires permissions this server does not support. It cannot be approved.",
+  "@web.admin.plugins.permissions.unsupportedRequired": {
+    "description": "Plugin installation permissions panel: unsupportedRequired.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.updateDescription": "The installed version keeps its current access. Approval applies only when this update is installed.",
+  "@web.admin.plugins.permissions.updateDescription": {
+    "description": "Plugin installation permissions panel: updateDescription.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.plugins.permissions.updateTitle": "Permissions for version {version}",
+  "@web.admin.plugins.permissions.updateTitle": {
+    "description": "Plugin installation permissions panel: updateTitle.",
+    "x-platforms": [
+      "web"
+    ],
+    "placeholders": {
+      "version": {
+        "type": "String",
+        "description": "Version of the pending plugin update."
+      }
+    }
+  },
   "web.admin.plugins.provisioning.applied": "Applied",
   "@web.admin.plugins.provisioning.applied": {
     "description": "Status of a declared plugin whose provisioning took effect.",
@@ -137268,6 +138197,27 @@
   "web.admin.users.detail.access.playback.remoteDescription": "Streams from outside your network",
   "@web.admin.users.detail.access.playback.remoteDescription": {
     "description": "Web: admin user detail, Access & limits tab, Playback & streaming card: help under Bitrate cap, remote.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.users.detail.access.playback.streamPriority": "Stream priority",
+  "@web.admin.users.detail.access.playback.streamPriority": {
+    "description": "Access policy and stream pool administration: users detail access playback streamPriority. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.users.detail.access.playback.streamPriorityHint": "0 = standard; higher wins when shared pool is full",
+  "@web.admin.users.detail.access.playback.streamPriorityHint": {
+    "description": "Access policy and stream pool administration: users detail access playback streamPriorityHint. Preserves the English shipped by the access-group stream pool feature.",
+    "x-platforms": [
+      "web"
+    ]
+  },
+  "web.admin.users.detail.access.playback.streamPriorityInvalid": "Enter 0 or a whole number",
+  "@web.admin.users.detail.access.playback.streamPriorityInvalid": {
+    "description": "Access policy and stream pool administration: users detail access playback streamPriorityInvalid. Preserves the English shipped by the access-group stream pool feature.",
     "x-platforms": [
       "web"
     ]
